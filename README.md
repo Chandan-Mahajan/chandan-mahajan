@@ -1,6 +1,8 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:164B80&height=220&section=header&text=Chandan%20Mahajan&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=Computer%20Science%20%26%20IT%20Undergraduate&descAlignY=58&descSize=17" alt="Chandan Mahajan — Computer Science & IT Undergraduate" />
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:164B80&height=220&section=header&text=Chandan%20Mahajan&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=Computer%20Science%20and%20IT%20Undergraduate&descAlignY=58&descSize=17" alt="Chandan Mahajan - Computer Science and IT Undergraduate" />
+
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Aspiring+Software+Developer;Exploring+AI+and+Web+Development;Learning.+Building.+Innovating.)](https://git.io/typing-svg)
 
