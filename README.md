@@ -67,7 +67,7 @@ Technologies I am learning and practicing:
 
 </div>
 
-<!-- Enable this section after the snake workflow has run successfully.
+
 ## 🐍 Contribution Snake
 
 <picture>
@@ -75,7 +75,7 @@ Technologies I am learning and practicing:
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/chandan-mahajan/chandan-mahajan/output/github-contribution-grid-snake.svg" />
   <img alt="Animated contribution snake" src="https://raw.githubusercontent.com/chandan-mahajan/chandan-mahajan/output/github-contribution-grid-snake.svg" />
 </picture>
--->
+
 
 ## 🤝 Connect With Me
 
